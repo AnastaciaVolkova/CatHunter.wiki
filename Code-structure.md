@@ -12,3 +12,6 @@ src/teleop/src/teleop_node.cpp
 src/joystick_server/src/joystick_server_node.cpp
 * works as server, receives requests for external machine
 * publish received bytes to topic teleop
+
+src/camera_streamer/src/camera_streamer_node.cpp
+* send data from camera to client via udp
