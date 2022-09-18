@@ -1,6 +1,12 @@
 Code structure of project
 src/motion_driver/src/motion_driver_node.cpp
-* stands for node motion_driver
-* controls velocity
+* controls wheels drivers
 * uses i2c interface
 * get commands from teleop
+src/teleop/src/teleop_node.cpp
+* compute velocity according to joystick commands
+* send topic with velocity to driver node
+* get commands from joystick 
+src/joystick_server/src/joystick_server_node.cpp
+* works as server, receives requests for external machine
+* publish received bytes to topic teleop
